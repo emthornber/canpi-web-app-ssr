@@ -331,15 +331,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c08606f8c3cbf4ce6ec8e28fb0014a2c086708fe954eaa885384a6165172e7e8"
 
 [[package]]
-name = "backitup"
-version = "0.1.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "28a625a14107d3a5edff553f32227992f3fab2d8179e4ff58d831afeb04f55a0"
-dependencies = [
- "chrono",
-]
-
-[[package]]
 name = "base64"
 version = "0.22.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -476,11 +467,10 @@ dependencies = [
 
 [[package]]
 name = "canpi-config"
-version = "0.1.11"
-source = "git+https://github.com/emthornber/canpi-config.git?tag=v0.1.11#797e47e48eb2aedbf8a00f6e2b8b06dc3aaab4ae"
+version = "0.1.12"
+source = "git+https://github.com/emthornber/canpi-config.git?tag=v0.1.12#2bcff13f22d622684e156e2e4883dad209e707e2"
 dependencies = [
  "anyhow",
- "backitup",
  "dotenv",
  "either",
  "env_logger",
@@ -500,7 +490,7 @@ dependencies = [
 
 [[package]]
 name = "canpi-web-app-ssr"
-version = "0.2.2"
+version = "0.2.3"
 dependencies = [
  "actix-files",
  "actix-rt",
